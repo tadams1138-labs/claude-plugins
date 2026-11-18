@@ -1,0 +1,36 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tadams-plugins",
+  "owner": {
+    "name": "Tom Adams"
+  },
+  "metadata": {
+    "description": "Tom Adams' Claude Code plugins for backlog management, time tracking and a TDD development pipeline."
+  },
+  "plugins": [
+    {
+      "name": "todo",
+      "source": {
+        "source": "github",
+        "repo": "tadams1138/claude-plugin-todo"
+      },
+      "description": "Numbered TODO.md backlog with one detail file per item; finished items move into the project spec."
+    },
+    {
+      "name": "timelog",
+      "source": {
+        "source": "github",
+        "repo": "tadams1138/claude-plugin-timelog"
+      },
+      "description": "Per-repo development time log in TIMELOG.md recorded automatically by hooks."
+    },
+    {
+      "name": "fireteam",
+      "source": {
+        "source": "github",
+        "repo": "tadams1138/claude-plugin-fireteam"
+      },
+      "description": "Spec author, TDD implementer, SOLID reviewer and retro agents run as one pipeline."
+    }
+  ]
+}
