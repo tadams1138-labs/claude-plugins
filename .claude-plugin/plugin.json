@@ -1,0 +1,11 @@
+{
+  "name": "timelog",
+  "version": "1.0.0",
+  "description": "Automatic per-repo billable development time log in TIMELOG.md, recorded from Claude Code activity and git commits in opted-in repos.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugin-timelog",
+  "license": "MIT",
+  "keywords": ["time-tracking", "timelog", "git", "hooks"]
+}
