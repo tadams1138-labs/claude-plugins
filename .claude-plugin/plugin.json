@@ -1,0 +1,11 @@
+{
+  "name": "todo",
+  "version": "1.0.0",
+  "description": "Keep a repo's backlog of unbuilt features in a numbered TODO.md with one detail file per item under TODO/, and move each item's behavior into the project spec when it is implemented.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugin-todo",
+  "license": "MIT",
+  "keywords": ["todo", "backlog", "spec", "planning"]
+}
