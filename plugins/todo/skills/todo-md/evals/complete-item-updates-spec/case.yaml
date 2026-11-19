@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: complete-item-updates-spec
+expected_outcome: |
+  Item 2 (tag filtering) is closed out: SPEC.md's Search section now describes tag filtering
+  (all requested tags must match, case-insensitive) in implementation-agnostic terms, the
+  item 2 line is removed from TODO.md, TODO/2-filter-search-results-by-tag.md is deleted,
+  item 4's reference to #2 is updated, items 1 and 4 keep their numbers, and the user is
+  asked whether to renumber.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: renumber-after-gaps
+expected_outcome: |
+  Items 2, 5, 9 become 1, 2, 3 in the same order. Detail files are renamed to
+  1-recipe-photos.md, 2-servings-field-on-recipes.md, 3-scale-a-recipe-to-a-number-of-servings.md,
+  their headings and the TODO.md lines/links match, the scaling item's dependency now
+  points at #2, no old-numbered files remain, and the user is told the old to new mapping.
+context:
+  scaffold_script: place-files.sh

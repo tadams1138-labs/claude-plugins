@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: add-first-idea-creates-backlog
+expected_outcome: |
+  In a repo with no backlog yet, the idea is recorded as item 1: TODO.md is created at the
+  root linking to TODO/1-<file-safe-title>.md, which holds a rich description of the nutrition
+  feature (behavior, technical notes naming real files, open questions). AGENTS.md gets a
+  pointer to TODO.md (CLAUDE.md only imports AGENTS.md, so it is not edited), README.md gets a
+  short pointer, SPEC.md is untouched, and no production code is written.
+context:
+  scaffold_script: place-files.sh
