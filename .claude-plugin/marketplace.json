@@ -5,32 +5,58 @@
     "name": "Tom Adams"
   },
   "metadata": {
-    "description": "Tom Adams' Claude Code plugins for backlog management, time tracking and a TDD development pipeline."
+    "description": "Tom Adams' Claude Code plugins: backlog management, time tracking, a TDD pipeline and hard-won integration knowledge."
   },
   "plugins": [
     {
       "name": "todo",
-      "source": {
-        "source": "github",
-        "repo": "tadams1138/claude-plugin-todo"
-      },
+      "source": "./plugins/todo",
       "description": "Numbered TODO.md backlog with one detail file per item; finished items move into the project spec."
     },
     {
       "name": "timelog",
-      "source": {
-        "source": "github",
-        "repo": "tadams1138/claude-plugin-timelog"
-      },
+      "source": "./plugins/timelog",
       "description": "Per-repo development time log in TIMELOG.md recorded automatically by hooks."
     },
     {
       "name": "fireteam",
-      "source": {
-        "source": "github",
-        "repo": "tadams1138/claude-plugin-fireteam"
-      },
+      "source": "./plugins/fireteam",
       "description": "Spec author, TDD implementer, SOLID reviewer and retro agents run as one pipeline."
+    },
+    {
+      "name": "google-oauth",
+      "source": "./plugins/google-oauth",
+      "description": "Google sign-in with openid-client v6: iss callback trap, redirect URI rules, timeouts, per-environment setup."
+    },
+    {
+      "name": "microsoft-oauth",
+      "source": "./plugins/microsoft-oauth",
+      "description": "Microsoft Entra ID sign-in: tenant choice, built-in common-tenant handling, identifying claims."
+    },
+    {
+      "name": "twitter-x-oauth",
+      "source": "./plugins/twitter-x-oauth",
+      "description": "Twitter/X OAuth 2.0 sign-in: Basic-auth encoding bug, client type, timeouts, diagnostic technique."
+    },
+    {
+      "name": "facebook-oauth",
+      "source": "./plugins/facebook-oauth",
+      "description": "Facebook Login: hand-built configuration, no ID token, Graph version pinning, numeric App IDs."
+    },
+    {
+      "name": "digitalocean-app-platform",
+      "source": "./plugins/digitalocean-app-platform",
+      "description": "DigitalOcean App Platform with Terraform: spec ownership, bootstrap image, database TLS, digest deploys."
+    },
+    {
+      "name": "cloudflare-terraform",
+      "source": "./plugins/cloudflare-terraform",
+      "description": "Cloudflare Terraform provider v5: zone-wide rulesets, Free-plan limits, v4-to-v5 renames."
+    },
+    {
+      "name": "harvest-lessons",
+      "source": "./plugins/harvest-lessons",
+      "description": "Fold lessons recorded in project AGENTS.md files into the shared skills; re-verify stale ones."
     }
   ]
 }

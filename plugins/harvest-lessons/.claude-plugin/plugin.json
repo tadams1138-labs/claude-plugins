@@ -1,0 +1,10 @@
+{
+  "name": "harvest-lessons",
+  "version": "1.0.0",
+  "description": "Fold lessons recorded in project AGENTS.md files into the shared skills and re-verify stale ones.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugins",
+  "license": "MIT"
+}

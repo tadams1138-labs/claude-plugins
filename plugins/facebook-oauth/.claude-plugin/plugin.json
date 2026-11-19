@@ -1,0 +1,10 @@
+{
+  "name": "facebook-oauth",
+  "version": "1.0.0",
+  "description": "Facebook Login: hand-built configuration, no ID token, Graph version pinning and quoting numeric App IDs.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugins",
+  "license": "MIT"
+}

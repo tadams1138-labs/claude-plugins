@@ -1,0 +1,10 @@
+{
+  "name": "google-oauth",
+  "version": "1.0.0",
+  "description": "Google sign-in with openid-client v6: the iss callback trap, redirect URI and error-branch rules, timeouts and per-environment Google Cloud setup.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugins",
+  "license": "MIT"
+}

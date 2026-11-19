@@ -1,0 +1,10 @@
+{
+  "name": "microsoft-oauth",
+  "version": "1.0.0",
+  "description": "Microsoft Entra ID sign-in: tenant choice, openid-client's built-in common-tenant issuer handling and which claim identifies a user.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugins",
+  "license": "MIT"
+}

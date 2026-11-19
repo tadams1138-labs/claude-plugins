@@ -5,7 +5,7 @@
   "author": {
     "name": "Tom Adams"
   },
-  "repository": "https://github.com/tadams1138/claude-plugin-todo",
+  "repository": "https://github.com/tadams1138/claude-plugins",
   "license": "MIT",
   "keywords": ["todo", "backlog", "spec", "planning"]
 }

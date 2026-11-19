@@ -1,0 +1,10 @@
+{
+  "name": "digitalocean-app-platform",
+  "version": "1.0.0",
+  "description": "DigitalOcean App Platform with Terraform: spec ownership, bootstrap image, managed database TLS, provider quirks and digest deploys.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugins",
+  "license": "MIT"
+}

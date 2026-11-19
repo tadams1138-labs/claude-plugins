@@ -5,7 +5,7 @@
   "author": {
     "name": "Tom Adams"
   },
-  "repository": "https://github.com/tadams1138/claude-plugin-fireteam",
+  "repository": "https://github.com/tadams1138/claude-plugins",
   "license": "MIT",
   "keywords": ["bdd", "tdd", "gherkin", "solid", "code-review", "pipeline", "agents"]
 }

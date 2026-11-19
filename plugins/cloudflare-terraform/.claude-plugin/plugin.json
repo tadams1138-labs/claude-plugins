@@ -1,0 +1,10 @@
+{
+  "name": "cloudflare-terraform",
+  "version": "1.0.0",
+  "description": "Cloudflare Terraform provider v5: zone-wide rulesets, Free-plan apply-time limits and v4-to-v5 renames.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugins",
+  "license": "MIT"
+}

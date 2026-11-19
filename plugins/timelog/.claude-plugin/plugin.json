@@ -5,7 +5,7 @@
   "author": {
     "name": "Tom Adams"
   },
-  "repository": "https://github.com/tadams1138/claude-plugin-timelog",
+  "repository": "https://github.com/tadams1138/claude-plugins",
   "license": "MIT",
   "keywords": ["time-tracking", "timelog", "git", "hooks"]
 }

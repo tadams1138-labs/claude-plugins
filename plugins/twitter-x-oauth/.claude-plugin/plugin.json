@@ -1,0 +1,10 @@
+{
+  "name": "twitter-x-oauth",
+  "version": "1.0.0",
+  "description": "Twitter/X OAuth 2.0 sign-in: the Basic-auth encoding bug, client type check, missing timeouts and a library-bypass diagnostic.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugins",
+  "license": "MIT"
+}
