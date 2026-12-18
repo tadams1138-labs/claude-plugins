@@ -1,6 +1,6 @@
 {
   "name": "harvest-lessons",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Record cross-project lessons in each repo's harvest.md (record-lesson) and fold them into the shared skills by hand from the owner's laptop (/harvest-lessons).",
   "author": {
     "name": "Tom Adams"
