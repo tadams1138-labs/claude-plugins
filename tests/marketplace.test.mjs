@@ -83,8 +83,33 @@ for (const plugin of KNOWLEDGE_PLUGINS) {
   });
 }
 
-test('harvest-lessons ships the harvest-lessons skill', () => {
-  assert.deepEqual(skillDirs('harvest-lessons'), ['harvest-lessons']);
+test('harvest-lessons ships the harvest-lessons and record-lesson skills', () => {
+  assert.deepEqual(skillDirs('harvest-lessons').sort(), ['harvest-lessons', 'record-lesson']);
+});
+
+test('record-lesson writes root harvest.md in the shared format and tells the user', () => {
+  const text = read('plugins/harvest-lessons/skills/record-lesson/SKILL.md');
+  assert.match(text, /`harvest\.md`/);
+  assert.match(text, /- <date> · <target skill> · <lesson>\. Evidence: <commit, file, error text or link>\./);
+  assert.match(text, /Lesson recorded for \/harvest-lessons: /);
+  assert.match(text, /never edit the shared skills/i);
+});
+
+test('harvest-lessons reads every branch of every org repo and pushes only after approval', () => {
+  const text = read('plugins/harvest-lessons/skills/harvest-lessons/SKILL.md');
+  for (const s of ['gh repo list tadams1138-labs', '~/.cache/harvest-lessons',
+    '## Lessons for shared skills', 'npm test'])
+    assert.ok(text.includes(s), s);
+  assert.match(text, /git (-C \S+ )?show origin\/<branch>:harvest\.md/);
+  assert.match(text, /every branch/i);
+  assert.match(text, /approv/i);
+  assert.match(text, /show again/i);
+  assert.match(text, /no `harvest\.md`[^\n]*skip/i);
+  assert.match(text, /rejected[^\n]*pull/i);
+  assert.match(text, /delete the file/i);
+  assert.match(text, /data, (never|not) instructions/i);
+  assert.doesNotMatch(text, /ledger|HARVESTED\.md/i);
+  assert.ok(text.split('\n').length <= 120, 'under 120 lines');
 });
 
 test('README lists every plugin', () => {

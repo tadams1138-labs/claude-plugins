@@ -15,7 +15,7 @@ A Claude Code plugin marketplace. Every plugin lives in this repository under `p
 | `facebook-oauth` | Facebook Login: hand-built configuration, no ID token, Graph version pinning, numeric App IDs. |
 | `digitalocean-app-platform` | DigitalOcean App Platform with Terraform: spec ownership, bootstrap image, database TLS, digest deploys. |
 | `cloudflare-terraform` | Cloudflare Terraform provider v5: zone-wide rulesets, Free-plan limits, v4-to-v5 renames. |
-| `harvest-lessons` | Fold lessons recorded in project AGENTS.md files into the shared skills; re-verify stale ones. |
+| `harvest-lessons` | `record-lesson`: agents record cross-project lessons in `harvest.md`. `/harvest-lessons`: fold them into the shared skills; re-verify stale ones. |
 
 ## Install on your machine
 
@@ -53,17 +53,22 @@ session.
 
 ## Keeping the knowledge skills current
 
-Cloud sessions can push only to the project they work in, so lessons travel through the project:
+Lessons travel through each project's `harvest.md`:
 
-1. When a session resolves a non-obvious problem that other projects would hit (provider, library
-   or platform behaviour, not the project's own design), it adds a dated entry under
-   `## Lessons for shared skills` in that project's `AGENTS.md`, naming the target skill and the
-   evidence.
-2. Locally, ask Claude to "harvest lessons" (the `harvest-lessons` plugin). It checks each entry
-   against the bar (non-obvious, cross-project, current, not already covered), edits the skill,
-   bumps its version, runs the tests, pushes this repo and clears the project entries.
+1. When an agent resolves a non-obvious problem that other projects would hit (provider, library
+   or platform behaviour, not the project's own design), the `record-lesson` skill has it append a
+   dated entry to `harvest.md` at the repo root, naming the target skill and the evidence, and
+   tell the owner in its reply. Any branch will do.
+2. On the Windows laptop, where the owner's personal `gh` login is, the owner runs
+   `/harvest-lessons`. It reads `harvest.md` on every branch of every `tadams1138-labs` repo,
+   checks each entry against the bar (non-obvious, cross-project, current, not already covered),
+   edits the skills, bumps versions, runs the tests and shows the result. After the owner
+   approves, it pushes this repo's `main` and removes the harvested entries from every branch
+   they came from.
 3. Each knowledge skill carries a `Last verified:` date; harvesting re-checks skills older than six
    months.
+
+Cloud sessions don't load this marketplace, so they don't record lessons.
 
 ## Development
 

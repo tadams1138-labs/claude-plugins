@@ -56,7 +56,7 @@
     {
       "name": "harvest-lessons",
       "source": "./plugins/harvest-lessons",
-      "description": "Fold lessons recorded in project AGENTS.md files into the shared skills; re-verify stale ones."
+      "description": "Record cross-project lessons in harvest.md and fold them into the shared skills with /harvest-lessons."
     }
   ]
 }
