@@ -1,0 +1,10 @@
+{
+  "name": "dotnet-mcp",
+  "version": "1.0.0",
+  "description": "MCP servers in C# with the official ModelContextProtocol SDK: stateless-by-default Streamable HTTP, no server push, and McpException at the tool boundary.",
+  "author": {
+    "name": "Tom Adams"
+  },
+  "repository": "https://github.com/tadams1138/claude-plugins",
+  "license": "MIT"
+}

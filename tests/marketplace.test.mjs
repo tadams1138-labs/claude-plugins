@@ -18,6 +18,7 @@ const PLUGINS = [
   'facebook-oauth',
   'digitalocean-app-platform',
   'cloudflare-terraform',
+  'dotnet-mcp',
   'harvest-lessons',
 ];
 
@@ -28,6 +29,7 @@ const KNOWLEDGE_PLUGINS = [
   'facebook-oauth',
   'digitalocean-app-platform',
   'cloudflare-terraform',
+  'dotnet-mcp',
 ];
 
 const skillDirs = plugin => {

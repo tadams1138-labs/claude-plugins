@@ -54,6 +54,11 @@
       "description": "Cloudflare Terraform provider v5: zone-wide rulesets, Free-plan limits, v4-to-v5 renames."
     },
     {
+      "name": "dotnet-mcp",
+      "source": "./plugins/dotnet-mcp",
+      "description": "MCP servers in C#: stateless-by-default Streamable HTTP, no server push, McpException for tool errors."
+    },
+    {
       "name": "harvest-lessons",
       "source": "./plugins/harvest-lessons",
       "description": "Record cross-project lessons in harvest.md and fold them into the shared skills with /harvest-lessons."

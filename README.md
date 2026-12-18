@@ -15,6 +15,7 @@ A Claude Code plugin marketplace. Every plugin lives in this repository under `p
 | `facebook-oauth` | Facebook Login: hand-built configuration, no ID token, Graph version pinning, numeric App IDs. |
 | `digitalocean-app-platform` | DigitalOcean App Platform with Terraform: spec ownership, bootstrap image, database TLS, digest deploys. |
 | `cloudflare-terraform` | Cloudflare Terraform provider v5: zone-wide rulesets, Free-plan limits, v4-to-v5 renames. |
+| `dotnet-mcp` | MCP servers in C#: stateless-by-default Streamable HTTP, no server push, McpException for tool errors. |
 | `harvest-lessons` | `record-lesson`: agents record cross-project lessons in `harvest.md`. `/harvest-lessons`: fold them into the shared skills; re-verify stale ones. |
 
 ## Install on your machine
